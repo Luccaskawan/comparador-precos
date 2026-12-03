@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Comparador de Preços</title>
+  <meta name="description" content="Compare o preço da prateleira com Mercado Livre e Amazon.">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Preços">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-titulo" id="titulo">Registrar</div>
+    <div class="topo-status" id="status-rede" hidden>offline</div>
+  </header>
+
+  <main id="conteudo" class="conteudo" aria-live="polite"></main>
+
+  <nav class="abas" aria-label="Navegação">
+    <a href="#registrar" data-aba="registrar"><span class="ico">🎤</span><span>Registrar</span></a>
+    <a href="#carrinhos" data-aba="carrinhos"><span class="ico">🛒</span><span>Carrinhos</span><b class="selo-aba" id="selo-carrinhos" hidden></b></a>
+    <a href="#historico" data-aba="historico"><span class="ico">📈</span><span>Histórico</span></a>
+    <a href="#ajustes" data-aba="ajustes"><span class="ico">⚙️</span><span>Ajustes</span></a>
+  </nav>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <noscript>Este app precisa de JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

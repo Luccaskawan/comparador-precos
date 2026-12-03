@@ -43,5 +43,12 @@ App para usar no celular durante compras em supermercado físico:
 5. Três carrinhos + tela de fechamento com links.
 6. Tela de histórico/variação de preços.
 
+## Estado atual (dez/2026)
+Etapas 1 a 6 implementadas (ver README). Pendências que dependem do usuário:
+- Validar a busca real no ML com as credenciais dele (não testável no ambiente de desenvolvimento).
+- Testar o link de carrinho multi-item da Amazon no iPhone.
+Decisões de implementação em `docs/decisoes.md` (dados no celular via IndexedDB, sessão do ML criptografada
+no celular, pareamento do login no iOS, plano B pelo catálogo do ML).
+
 ## Convenções
 - Responder e comentar em português.

@@ -1,4 +1,4 @@
 # Frontend (PWA)
 
-Ainda não iniciado. Plano: PWA instalável, reconhecimento de voz do navegador (Web Speech API),
-fila offline (IndexedDB) que sincroniza com o backend quando houver rede.
+JavaScript puro, sem etapa de build: o backend serve esta pasta. Veja o README principal.
+Testes do interpretador de fala: `npm test` na raiz.
